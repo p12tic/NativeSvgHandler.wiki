@@ -1,0 +1,4 @@
+Welcome to the NativeSvgHandler wiki!
+
+===Links to pages that use the extension===
+*
